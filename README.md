@@ -1,7 +1,8 @@
 # LAMIR 2026 – Summer Code
 
-[![Static Badge](https://img.shields.io/badge/Slides%20%F0%9F%93%81-lightgreen)](SLIDES_LINK) [![Static Badge](https://img.shields.io/badge/GTZAN%20Dataset%20%F0%9F%92%BE-lightblue)](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification) [![Static Badge](https://img.shields.io/badge/Implementation%20Notebook%20%F0%9F%93%93-lightgray)](audio_fingerprinting.ipynb) 
- [![Static Badge](https://img.shields.io/badge/Interactive%20Sandbox%20%F0%9F%93%93-lightgray)](fingerprinting_sandbox.ipynb) 
+[![Static Badge](https://img.shields.io/badge/-Drive_%F0%9F%97%82%EF%B8%8F_(Slides_%26_Solutions)-lightgreen)](https://drive.google.com/drive/folders/1eDFkUZbDmaUw5sTmlvg1rABebO0IwG9D?usp=drive_link)
+ [![Static Badge](https://img.shields.io/badge/GTZAN%20Dataset%20%F0%9F%92%BE-lightblue)](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification) [![Static Badge](https://img.shields.io/badge/Implementation%20Notebook%20%F0%9F%93%93-lightgray)](audio_fingerprinting.ipynb) 
+ [![Static Badge](https://img.shields.io/badge/Interactive%20Sandbox%20%F0%9F%93%93-lightgray)](fingerprinting_sandbox.ipynb)
 
 ## Breaking Shazam: An Introduction to Audio Fingerprinting
 
