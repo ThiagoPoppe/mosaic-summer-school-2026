@@ -1,12 +1,12 @@
-# LAMIR 2026 – Summer Code
+# MOSAIC Summer School 2026
 
-[![Static Badge](https://img.shields.io/badge/-Drive_%F0%9F%97%82%EF%B8%8F_(Slides_%26_Solutions)-lightgreen)](https://drive.google.com/drive/folders/1eDFkUZbDmaUw5sTmlvg1rABebO0IwG9D?usp=drive_link)
+[![Static Badge](https://img.shields.io/badge/-Drive_%F0%9F%97%82%EF%B8%8F_(Slides_%26_Solutions)-lightgreen)](https://drive.google.com/drive/folders/13xkAP2VurHfASkSFFoUICsV5gsQ2QuEv?usp=sharing)
  [![Static Badge](https://img.shields.io/badge/GTZAN%20Dataset%20%F0%9F%92%BE-lightblue)](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification) [![Static Badge](https://img.shields.io/badge/Implementation%20Notebook%20%F0%9F%93%93-lightgray)](audio_fingerprinting.ipynb) 
  [![Static Badge](https://img.shields.io/badge/Interactive%20Sandbox%20%F0%9F%93%93-lightgray)](fingerprinting_sandbox.ipynb)
 
 ## Breaking Shazam: An Introduction to Audio Fingerprinting
 
-An interactive introduction to **Music Information Retrieval (MIR)** through audio fingerprinting. Inspired by the original Shazam algorithm proposed by [Wang (2003)](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf), this Summer Code explores how computers identify music recordings from short audio excerpts, how audio fingerprints are constructed, and under which real-world conditions the algorithm starts to fail.
+An interactive introduction to **Music Information Retrieval (MIR)** through audio fingerprinting. Inspired by the original Shazam algorithm proposed by [Wang (2003)](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf), this Summer School explores how computers identify music recordings from short audio excerpts, how audio fingerprints are constructed, and under which real-world conditions the algorithm starts to fail.
 
 The activities combine theoretical presentations, guided implementations, and an open experimental sandbox, allowing participants to understand, reproduce, and stress-test a classic music identification system.
 
@@ -36,8 +36,8 @@ If you prefer running the material locally, we recommend creating an isolated Py
 
 1. **Clone the repository:**
     ```bash
-    git clone https://github.com/ThiagoPoppe/lamir2026-summer-code.git
-    cd lamir2026-summer-code
+    git clone https://github.com/ThiagoPoppe/mosaic-summer-school-2026.git
+    cd mosaic-summer-school-2026
     ```
 
 2. **Create and activate a virtual environment:**
@@ -93,7 +93,7 @@ If you prefer running the material locally, we recommend creating an isolated Py
 
 ## 🎯 Learning Objectives
 
-By the end of this Summer Code, participants should be able to:
+By the end of this Summer School, participants should be able to:
 
 - Understand the fundamentals of Music Information Retrieval and audio-based music identification.
 - Explain the main concepts behind audio fingerprinting.
@@ -122,4 +122,6 @@ Wang, A. (2003). *An Industrial-Strength Audio Search Algorithm*. Proceedings of
 
 ---
 
-**Organized as part of LAMIR 2026 – Summer Code.**
+**Shazam is a registered trademark of Apple Inc. This is an independent educational summer school.**
+
+**Organized by the MOSAIC Research Group (UFMG) alongside LAMIR 2026.**
