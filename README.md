@@ -29,7 +29,11 @@ The activities combine theoretical presentations, guided implementations, and an
 You can run the notebooks either in the cloud via **Google Colab** or locally on your machine.
 
 ### Option 1: Google Colab (Recommended for quick start)
-No local installation is required. Simply open any notebook in this repository and click the **"Open in Colab"** badge at the top of the file. Make sure to uncomment and run the setup cell at the beginning of the notebook to clone the repository and install the required dependencies.
+No local installation is required. To run any notebook in the cloud:
+
+1. Download the `.ipynb` file you want to run from this repository (or go to [Google Colab](https://colab.research.google.com/), select **File → Open notebook → GitHub**, and search for `ThiagoPoppe/mosaic-summer-school-2026`).
+2. If you downloaded the file locally, upload it via **File → Upload notebook**.
+3. Uncomment and run the setup cell at the beginning of the notebook.
 
 ### Option 2: Local Installation
 If you prefer running the material locally, we recommend creating an isolated Python virtual environment (`.venv`) and installing **JupyterLab** for the best experience with interactive audio players and widgets:
