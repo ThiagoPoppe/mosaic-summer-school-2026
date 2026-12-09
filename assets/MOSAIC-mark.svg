@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">MOSAIC Logo</title>
+  <defs>
+    <mask id="facet-gaps">
+      <rect width="500" height="500" fill="#ffffff" />
+      <g stroke="#000000" stroke-width="7.5" stroke-linecap="square" fill="none">
+        <line x1="173" y1="106" x2="173" y2="296" />
+        <line x1="250" y1="150" x2="250" y2="252" />
+        <line x1="327" y1="106" x2="327" y2="296" />
+        <line x1="96" y1="68" x2="173" y2="201.5" />
+        <line x1="96" y1="246" x2="173" y2="112.5" />
+        <line x1="404" y1="68" x2="327" y2="201.5" />
+        <line x1="404" y1="246" x2="327" y2="112.5" />
+        <line x1="96" y1="246" x2="250" y2="157" />
+        <line x1="404" y1="246" x2="250" y2="157" />
+        <line x1="96" y1="246" x2="173" y2="290.5" />
+        <line x1="404" y1="246" x2="327" y2="290.5" />
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#facet-gaps)">
+    <polygon points="96,68 96,246 147.33,157" fill="#242653" />
+    <polygon points="96,68 173,112.5 147.33,157" fill="#30366B" />
+    <polygon points="173,112.5 173,201.5 147.33,157" fill="#39417D" />
+    <polygon points="96,246 173,201.5 147.33,157" fill="#2D3267" />
+    <polygon points="96,246 173,201.5 173,290.5" fill="#242653" />
+    <polygon points="96,246 96,335 173,290.5" fill="#1D214B" />
+    <polygon points="173,112.5 173,201.5 250,157" fill="#555C9E" />
+    <polygon points="173,201.5 250,157 250,246" fill="#6970AB" />
+    <polygon points="327,112.5 327,201.5 250,157" fill="#39417D" />
+    <polygon points="327,201.5 250,157 250,246" fill="#4B5294" />
+    <polygon points="327,112.5 327,201.5 352.67,157" fill="#30366B" />
+    <polygon points="327,112.5 404,68 352.67,157" fill="#30366B" />
+    <polygon points="404,68 404,246 352.67,157" fill="#242653" />
+    <polygon points="327,201.5 404,246 352.67,157" fill="#1D214B" />
+    <polygon points="327,201.5 327,290.5 404,246" fill="#242653" />
+    <polygon points="327,290.5 404,246 404,335" fill="#242653" />
+  </g>
+  <text
+    x="261"
+    y="414"
+    text-anchor="middle"
+    fill="#ffffff"
+    font-family="Barlow, 'DIN Alternate', 'Bahnschrift', 'Arial Narrow', sans-serif"
+    font-size="68"
+    font-weight="700"
+    letter-spacing="22"
+  >MOSAIC</text>
+</svg>
