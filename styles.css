@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "MOSAIC Antonio";
+  src: url("assets/MOSAIC-Antonio.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --green: #34af85;
@@ -109,7 +117,7 @@ a {
 .hero h1 {
   margin: 0;
   color: var(--navy);
-  font-family: var(--font-title);
+  font-family: "MOSAIC Antonio", sans-serif;
   font-size: clamp(4.5rem, 11vw, 8rem);
   font-weight: 600;
   letter-spacing: -0.035em;

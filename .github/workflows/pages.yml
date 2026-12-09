@@ -33,7 +33,7 @@ jobs:
         run: |
           mkdir -p _site/assets
           cp index.html styles.css _site/
-          cp assets/MOSAIC.html assets/MOSAIC-mark.svg _site/assets/
+          cp assets/MOSAIC.html assets/MOSAIC-mark.svg assets/MOSAIC-Antonio.woff2 assets/OFL.txt _site/assets/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
