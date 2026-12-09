@@ -59,12 +59,11 @@ a {
   line-height: 1.15;
 }
 
-.brand img {
-  width: 52px;
-  height: 38px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 4px;
+.brand-logo {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 auto;
+  object-fit: contain;
 }
 
 .brand-year {
@@ -116,6 +115,20 @@ a {
   letter-spacing: -0.035em;
   line-height: 0.88;
   text-transform: uppercase;
+}
+
+.hero-title-acronym {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.hero-title-mark {
+  width: 0.86em;
+  height: 0.86em;
+  margin-right: 0.04em;
+  flex: 0 0 auto;
+  object-fit: contain;
 }
 
 .hero-subtitle {
@@ -381,10 +394,11 @@ a {
   display: block;
 }
 
-.footer-mark img {
-  width: min(100%, 190px);
-  height: auto;
+.footer-logo {
+  width: 150px;
+  height: 150px;
   display: block;
+  object-fit: contain;
 }
 
 .footer-event p,

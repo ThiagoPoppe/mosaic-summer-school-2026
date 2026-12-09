@@ -1,4 +1,4 @@
-name: Deploy paper site
+name: Deploy MOSAIC Summer School site
 
 on:
   push:
@@ -33,7 +33,7 @@ jobs:
         run: |
           mkdir -p _site/assets
           cp index.html styles.css _site/
-          cp assets/logo_main.png _site/assets/
+          cp assets/MOSAIC.html assets/MOSAIC-mark.svg _site/assets/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
