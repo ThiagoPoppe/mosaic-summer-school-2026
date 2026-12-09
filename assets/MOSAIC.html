@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MOSAIC Logo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="MOSAIC Logo">
+    <defs>
+      <!-- Transparent internal seams between all 16 facets -->
+      <mask id="facet-gaps">
+        <rect width="500" height="500" fill="#ffffff" />
+        <g stroke="#000000" stroke-width="7.5" stroke-linecap="square" fill="none">
+          <!-- Vertical column dividers -->
+          <line x1="173" y1="106" x2="173" y2="296" />
+          <line x1="250" y1="150" x2="250" y2="252" />
+          <line x1="327" y1="106" x2="327" y2="296" />
+
+          <!-- Upper-left X diagonals -->
+          <line x1="96" y1="68" x2="173" y2="201.5" />
+          <line x1="96" y1="246" x2="173" y2="112.5" />
+
+          <!-- Upper-right X diagonals -->
+          <line x1="404" y1="68" x2="327" y2="201.5" />
+          <line x1="404" y1="246" x2="327" y2="112.5" />
+
+          <!-- Inner V & lower stem diagonals -->
+          <line x1="96" y1="246" x2="250" y2="157" />
+          <line x1="404" y1="246" x2="250" y2="157" />
+          <line x1="96" y1="246" x2="173" y2="290.5" />
+          <line x1="404" y1="246" x2="327" y2="290.5" />
+        </g>
+      </mask>
+    </defs>
+
+    <!-- Geometric 'M' Facets -->
+    <g mask="url(#facet-gaps)">
+      <!-- Left stem upper X -->
+      <polygon points="96,68 96,246 147.33,157" fill="#D74058" />
+      <polygon points="96,68 173,112.5 147.33,157" fill="#D53A52" />
+      <polygon points="173,112.5 173,201.5 147.33,157" fill="#D63F56" />
+      <polygon points="96,246 173,201.5 147.33,157" fill="#D53C54" />
+
+      <!-- Left stem lower -->
+      <polygon points="96,246 173,201.5 173,290.5" fill="#D1314B" />
+      <polygon points="96,246 96,335 173,290.5" fill="#CE2642" />
+
+      <!-- Inner left -->
+      <polygon points="173,112.5 173,201.5 250,157" fill="#DF6B7D" />
+      <polygon points="173,201.5 250,157 250,246" fill="#E78796" />
+
+      <!-- Inner right -->
+      <polygon points="327,112.5 327,201.5 250,157" fill="#D8485E" />
+      <polygon points="327,201.5 250,157 250,246" fill="#DC6679" />
+
+      <!-- Right stem upper X -->
+      <polygon points="327,112.5 327,201.5 352.67,157" fill="#D22D48" />
+      <polygon points="327,112.5 404,68 352.67,157" fill="#D22D48" />
+      <polygon points="404,68 404,246 352.67,157" fill="#CF223E" />
+      <polygon points="327,201.5 404,246 352.67,157" fill="#CA1F3B" />
+
+      <!-- Right stem lower -->
+      <polygon points="327,201.5 327,290.5 404,246" fill="#CE2340" />
+      <polygon points="327,290.5 404,246 404,335" fill="#CE2340" />
+    </g>
+
+    <!-- Wordmark -->
+    <text
+      x="261"
+      y="414"
+      text-anchor="middle"
+      fill="#000000"
+      font-family="'Barlow', 'DIN Alternate', 'Bahnschrift', 'Arial Narrow', sans-serif"
+      font-size="68"
+      font-weight="700"
+      letter-spacing="22"
+    >MOSAIC</text>
+  </svg>
+</body>
+</html>
