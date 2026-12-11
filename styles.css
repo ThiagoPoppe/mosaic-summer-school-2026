@@ -108,13 +108,16 @@ a {
 }
 
 .hero h1 {
+  max-width: 1000px;
   margin: 0;
+  margin-inline: auto;
   color: var(--navy);
   font-family: var(--font-title);
   font-size: clamp(2.5rem, 7vw, 6rem);
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1;
+  text-wrap: balance;
 }
 
 .hero-title-acronym {
@@ -189,11 +192,14 @@ a {
   color: #696b76;
   border-color: #c9cbd0;
   background: #e8e9eb;
+  cursor: not-allowed;
+  transition: none;
 }
 
 .button-muted:hover {
   color: #4c4e57;
-  background: #dcdee1;
+  background: #e8e9eb;
+  transform: none;
 }
 
 .hero-meta {
