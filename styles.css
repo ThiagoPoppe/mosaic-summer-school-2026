@@ -369,17 +369,22 @@ a {
   font-size: 0.9rem;
 }
 
-.references-section {
+.location-section {
   padding-top: 0;
   padding-bottom: 96px;
 }
 
-.reference {
-  max-width: 730px;
-  margin: 0;
-  padding-left: 18px;
-  border-left: 3px solid var(--orange);
-  color: #545661;
+.location-address {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.location-map {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  display: block;
+  border: 0;
 }
 
 .site-footer {
@@ -509,7 +514,7 @@ a {
     padding-left: 20px;
   }
 
-  .references-section {
+  .location-section {
     padding-bottom: 72px;
   }
 
